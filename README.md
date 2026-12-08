@@ -22,9 +22,9 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
 
 ## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+<img width="1211" height="1299" alt="Monochrome Mechanical Bracket Drawing" src="https://github.com/user-attachments/assets/b49048e1-b3a0-40c6-82cc-5a2f699eb1af" />
 
-## OUTPUT\
+## OUTPUT
 <img width="552" height="604" alt="Screenshot 2026-12-08 172147" src="https://github.com/user-attachments/assets/34447719-9d2d-4d55-817e-a5fce5eab245" />
 <img width="808" height="559" alt="Screenshot 2026-12-08 172556" src="https://github.com/user-attachments/assets/bd42d5c8-b96c-45fb-8631-f1756ae4c933" />
 
